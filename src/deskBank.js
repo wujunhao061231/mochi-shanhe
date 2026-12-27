@@ -1,0 +1,2 @@
+// Rendered by audio/desk.py. Offset and duration in seconds.
+export const deskBank={"key0":[0.0,0.447],"key1":[0.519,0.447],"key2":[1.038,0.447],"key3":[1.557,0.447],"seal0":[2.076,0.86],"seal1":[3.008,0.86],"leaf0":[3.94,0.588],"leaf1":[4.6,0.588],"tray0":[5.26,0.619],"tray1":[5.951,0.619],"tray2":[6.642,0.619],"open":[7.333,0.906],"mount":[8.311,0.906],"return":[9.289,0.906],"launch":[10.267,1.395],"prize":[11.734,2.89],"record":[14.696,2.54],"close":[17.308,1.09]}

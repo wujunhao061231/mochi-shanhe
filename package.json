@@ -1,0 +1,19 @@
+{
+  "name": "mochi-shanhe",
+  "version": "1.0.0",
+  "private": true,
+  "description": "墨驰山河 · 水墨国风 3D 街机赛车",
+  "license": "ISC",
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "start": "node scripts/serve.mjs",
+    "test": "node --test test/laps.test.mjs"
+  },
+  "dependencies": {
+    "three": "0.180.0"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2"
+  }
+}

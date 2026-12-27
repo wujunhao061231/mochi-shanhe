@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><link rel="icon" href="data:,">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<meta name="theme-color" content="#f2efe2">
+<title>墨驰山河 · 回锋试车场</title>
+<style>/*CSS*/</style></head>
+<body>
+<canvas id="view" aria-label="回锋三维试车场"></canvas>
+<canvas id="meter" aria-hidden="true"></canvas>
+<div id="intro">
+<div id="mapPick" role="group" aria-label="在路线图上选弯练习"></div>
+<div class="first"><small id="approach">首弯右转 180°</small>
+<div><span id="pinBrake" hidden><kbd>S</kbd> ＋ </span><kbd>空格</kbd> ＋ <kbd id="turnKey">D</kbd> <span id="method">方向加 S 减速漂移，X 收油</span></div></div>
+<button id="start"><kbd>Enter</kbd><span>点击发车</span><svg aria-hidden="true" viewBox="0 0 42 16"><path d="M1 8H39M28 1l11 7-11 7"/></svg></button>
+<div class="hints"><span><kbd>C</kbd> 视角</span><span><kbd>R</kbd> 重试</span><span><kbd>Esc</kbd> 选弯</span></div>
+</div>
+<nav>
+<button id="audio" aria-label="切换声音 M" title="声音 · M"><svg viewBox="0 0 28 28"><path d="M4 11h5l6-5v16l-6-5H4z"/><path class="on" d="M18 10q4 4 0 8m3-11q7 7 0 14"/><path class="off" d="m19 11 6 6m0-6-6 6"/></svg></button>
+<button id="pause" aria-label="暂停及操作指南 Esc" title="暂停及按键 · Esc"><svg viewBox="0 0 28 28"><path d="M10 7v14m8-14v14" stroke-width="3.2"/></svg></button>
+</nav>
+<aside hidden id="menu" role="dialog" aria-label="试车场菜单">
+<section>
+<header><small id="mark">墨驰山河　／　回锋</small><h2 id="title">暂歇</h2></header>
+<div id="score"></div>
+<div class="controls">
+<div><kbd>Enter</kbd> 发车　<kbd>S</kbd> 刹车、倒车</div>
+<div><kbd>A</kbd><kbd>D</kbd> 左右转向　<kbd>X</kbd> 收油</div>
+<div><kbd>空格</kbd> ＋ 方向　漂移</div>
+<div><kbd>Shift</kbd> 氮气　小满 / 大满</div>
+<div><kbd>C</kbd> 切换视角　<kbd>M</kbd> 声音</div>
+<div><kbd>R</kbd> 重试　<kbd>Tab</kbd> 换手感重跑</div>
+</div>
+<div id="angleTuning" hidden>
+<label for="driftAngle">长弯侧滑角</label>
+<input id="driftAngle" type="range" min="55" max="78" step="1" value="66" aria-describedby="angleTip">
+<output id="angleValue" for="driftAngle">66°</output>
+<small id="angleTip">角度越大，过弯越紧</small>
+<button type="button" id="angleReset">恢复 66°</button>
+</div>
+<p><span id="brakeGuide">发卡弯见红标同时按住 S ＋ 空格 ＋ 方向键，绿标全松。按住空格，轻点方向键，再按住同一方向键甩尾。<br>方向加 S 减速漂移，按住空格再松 S 可续漂。</span>长漂后反打接超级小喷，松刹后按 Shift 可边漂边喷。</p>
+<h3>分弯练习 <small>从弯前起跑，不计圈速</small><small id="shortcuts"></small></h3>
+<div id="turns" role="group" aria-label="选弯练习"></div>
+<footer><button id="lap">重跑全程</button><button id="resume">继续试车</button></footer>
+</section>
+</aside>
+<button id="compare" type="button" aria-label="切换漂移手感并重新起跑" aria-pressed="false" title="Tab · 切换漂移手感并重新起跑">
+<span>自由漂移</span><span>原版对照</span><kbd>Tab</kbd></button>
+<div id="wait"><div>回锋</div><small>正在铺设赛道</small></div>
+<!--LICENSE-->
+<script>/*JS*/</script></body></html>

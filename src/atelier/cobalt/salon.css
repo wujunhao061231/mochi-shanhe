@@ -1,0 +1,25 @@
+[data-youlong] #lake:after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 52% 48%,#f7f1e7db 0%,#faf4e9a6 32%,#f8eedd08 67%),linear-gradient(to top,#f9f1e5d9,transparent 18%)}
+.qy-study{font:calc(19 * var(--u))/1.4 var(--song);letter-spacing:.12em}
+.qy-study header,.qy-study aside,.qy-study footer{position:absolute;left:4.8%;top:5.76%}
+.qy-study header{text-shadow:1px 1px 6px #f8f1e3,0 0 12px #fff7e9}
+.qy-series,.qy-source{font-size:.847em;color:#374643;text-indent:.28em}
+.qy-series{display:flex;align-items:center;color:#264e63}
+.qy-series i{height:1px;width:2.89em;background:linear-gradient(90deg,#224563bb,#9b8869)}
+.qy-source{margin-top:.673em;letter-spacing:.104em}
+.qy-study h1{margin:.061em 0;letter-spacing:.018em;color:#142838;font:3.891em/1 var(--brush);display:flex;align-items:center;transform:rotate(-2deg)}
+.qy-study .seal.qy-seal{font-size:.294em;margin-top:.57em;margin-left:.178em;transform:rotate(6deg)}
+.qy-study aside{left:auto;right:4.8%;display:flex;gap:.671em}
+.qy-study aside button{background:#faf3e2db;border-color:#203040a1;font-size:1.176em}
+.qy-study footer{top:auto;bottom:5%;right:4.8%;display:flex;gap:.62em;flex-direction:column;align-items:flex-start}
+.qy-views{display:flex;align-items:center;background:radial-gradient(#fbf6ec96 30%,transparent 80%);margin-left:-.891em}
+.qy-views button{height:2.473em;width:4.21em;letter-spacing:.109em;font-weight:700;font-size:1.076em;position:relative}
+.qy-views button[aria-pressed=true]{isolation:isolate;color:#fffbec}
+.qy-views button[aria-pressed=true]:before{content:"";position:absolute;inset:0 -.181em;background:linear-gradient(73deg,#1e303c,#1d465a 78%,#274e63d9);mask:var(--wash) center / 100% 100%;z-index:-1}
+.qy-views button:nth-child(5){margin-left:1.462em}
+.qy-views button:nth-child(5):after{content:"";position:absolute;background:#3f546979;left:-.79em;width:1px;top:23%;height:56%;transform:rotate(17deg)}
+.qy-hint{font-size:.787em;color:#514d42;letter-spacing:.061em}
+.qy-cta{position:absolute;right:-.82em;bottom:0;display:flex;align-items:center;gap:1.49em}
+.qy-cta .wash{font-size:1.951em}
+.qy-animate{font:1.549em var(--brush);gap:.329em;color:#214051}
+.qy-animate kbd{font:600 .591em var(--num);border:1px solid;border-radius:.214em;opacity:.836;padding:.024em .376em}
+@media(max-aspect-ratio:7/5){.qy-study{font-size:1.37vw}}

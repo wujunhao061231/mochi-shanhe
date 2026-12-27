@@ -1,0 +1,12 @@
+.DS_Store
+node_modules/
+dist/
+local-music/
+assets/lobby.mp3
+assets/theme*.mp3
+.env
+.env.*
+*.log
+*.part
+*.pem
+*.key
